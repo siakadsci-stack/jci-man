@@ -1,0 +1,6 @@
+{
+  "appId": "ci.jciman.dscapital",
+  "appName": "JCI Man",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
